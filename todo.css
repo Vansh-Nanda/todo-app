@@ -1,0 +1,73 @@
+body{
+  font-family: Arial;
+}
+#main-heading{
+  text-align: center;
+}
+.input-grid{
+  display: grid;
+  grid-template-columns: 1fr 150px 100px;
+  gap: 15px;
+  width: 90%;
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+#todo-input, #todo-date{
+  font-size: 15px;
+  padding: 10px 5px;
+}
+.btn-delete{
+  background-color: brown;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0px;
+  cursor: pointer;
+}
+.btn-todo{
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0px;
+  cursor: pointer;
+}
+.todo-row{
+  display: grid;
+  grid-template-columns: 1fr 150px 100px;
+  gap: 15px;
+  align-items: center;
+  margin-top: 10px;
+  width: 90%;
+  max-width: 600px;
+}
+
+
+.todo-container{
+  margin-top: 20px;
+}
+body{
+  font-family: Arial;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 500px){
+  .input-grid,
+  .todo-row{
+    grid-template-columns: 1fr;
+  }
+
+  .btn-todo,
+  .btn-delete{
+    width: 100%;
+  }
+}
+.todo-text{
+  white-space: normal;     /* normal wrapping */
+  word-break: break-word; /* long words handle */
+  text-overflow: ellipsis;
+}
+
+
